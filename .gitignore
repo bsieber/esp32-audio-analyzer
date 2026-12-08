@@ -1,0 +1,19 @@
+# Compiled binaries and build directories
+build/
+*.bin
+*.elf
+*.hex
+*.map
+
+# Editor and OS temporary files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Logs and runtime files
+*.log
+scratch/
